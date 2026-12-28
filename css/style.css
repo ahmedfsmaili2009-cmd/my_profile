@@ -357,12 +357,7 @@ code {
 }
 
 .status-dot {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background-color: var(--accent-emerald);
-  box-shadow: 0 0 8px var(--accent-emerald);
-  animation: pulse-dot 2s infinite ease-in-out;
+  display: none;
 }
 
 @keyframes pulse-dot {
@@ -509,9 +504,9 @@ code {
 
 .section-tag {
   font-family: var(--font-mono);
-  font-size: 0.8rem;
+  font-size: 0.9rem;
   font-weight: 600;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.08em;
   color: var(--accent-cyan);
   text-transform: uppercase;
   margin-bottom: 8px;
@@ -525,11 +520,7 @@ code {
 }
 
 .section-divider {
-  width: 50px;
-  height: 3px;
-  background: var(--accent-blue);
-  border-radius: 2px;
-  margin-bottom: 16px;
+  display: none;
 }
 
 .section-intro {
